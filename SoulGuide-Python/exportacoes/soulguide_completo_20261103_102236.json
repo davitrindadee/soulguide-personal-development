@@ -1,0 +1,33 @@
+{
+    "usuarios": [
+        {
+            "codigo": 1,
+            "nome": "Davi",
+            "email": "davi@email.com"
+        }
+    ],
+    "missoes": [
+        {
+            "codigo": 101,
+            "nome": "Reciclagem consciente",
+            "descricao": "Separar materiais recicláveis corretamente",
+            "pontos": 20
+        }
+    ],
+    "acoes": [
+        {
+            "codigo": 201,
+            "nome": "Reciclagem",
+            "categoria": "Meio ambiente",
+            "pontos": 15
+        }
+    ],
+    "pontuacoes": [
+        {
+            "codigo": 1,
+            "codigo_usuario": 1,
+            "codigo_acao": 201,
+            "pontos": 15
+        }
+    ]
+}
